@@ -1,5 +1,9 @@
 # una-ihcux-lista03
+
 Esse projeto é aplicado na 1ª Heurística da Nielsen pois ele informa todo o processamento para o usuário, como sincronização, verificação, leitura de memória ram e finalização em um tempo razoável
+
+
+
 <img width="363" height="173" alt="image" src="https://github.com/user-attachments/assets/da73dcb7-5fd9-42be-923d-34955897fd18" />
 
 <img width="327" height="174" alt="image" src="https://github.com/user-attachments/assets/519e4def-4d7f-4086-b290-45989af22027" />
